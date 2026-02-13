@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "826525003766",
+    "project_id": "ansh-myapp-firebase-2026",
+    "storage_bucket": "ansh-myapp-firebase-2026.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:826525003766:android:552590f41133f4ec0561d7",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8qlLSEvnhPgQLNP02QpP2p_CJ7w-8O-o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
